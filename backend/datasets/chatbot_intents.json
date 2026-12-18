@@ -1,0 +1,445 @@
+{
+  "intents": [
+    {
+      "tag": "chao_hoi",
+      "action": "info",
+      "patterns": [
+        "Xin chào",
+        "Hello shop",
+        "Chào bạn",
+        "Hi",
+        "Shop ơi",
+        "Alo có ai không",
+        "Chào buổi sáng",
+        "Chào buổi tối",
+        "Tư vấn giúp mình",
+        "Ad ơi"
+      ],
+      "responses": [
+        "Xin chào! Mình là trợ lý AI của Shop DT. Bạn cần tư vấn điện thoại (chơi game, chụp ảnh, pin trâu, giá rẻ), tìm phụ kiện (sạc, tai nghe, ốp lưng) hay hỏi về bảo hành, giao hàng?"
+      ]
+    },
+    {
+      "tag": "tam_biet",
+      "action": "info",
+      "patterns": [
+        "Tạm biệt",
+        "Bye shop",
+        "Bye bye",
+        "Hẹn gặp lại",
+        "Mình đi đây",
+        "Chào tạm biệt"
+      ],
+      "responses": [
+        "Tạm biệt bạn! Chúc bạn một ngày tốt lành. Khi nào cần mua điện thoại hay phụ kiện cứ nhắn Shop DT nhé!"
+      ]
+    },
+    {
+      "tag": "cam_on",
+      "action": "info",
+      "patterns": [
+        "Cảm ơn bạn",
+        "Thanks shop",
+        "Cám ơn nhiều nhé",
+        "OK cảm ơn",
+        "Thank you",
+        "Cảm ơn ad",
+        "Tuyệt vời cảm ơn shop"
+      ],
+      "responses": [
+        "Rất vui được hỗ trợ bạn! Nếu cần tư vấn thêm sản phẩm nào cứ nhắn mình nhé."
+      ]
+    },
+    {
+      "tag": "thong_tin_cua_hang",
+      "action": "info",
+      "patterns": [
+        "Cửa hàng ở đâu",
+        "Địa chỉ shop ở đâu vậy",
+        "Shop mở cửa mấy giờ",
+        "Giờ làm việc của cửa hàng",
+        "Số điện thoại liên hệ shop",
+        "Hotline cửa hàng là gì",
+        "Email hỗ trợ của shop",
+        "Chủ nhật shop có mở cửa không",
+        "Shop có bán trực tiếp không"
+      ],
+      "responses": [
+        "Shop DT tọa lạc tại TP. Hồ Chí Minh, mở cửa từ 8:00 – 21:00 (Thứ 2 – Chủ nhật). Bạn có thể liên hệ Hotline 1900 0000 hoặc email support@khodienthoai.vn để được hỗ trợ nhanh nhất!"
+      ]
+    },
+    {
+      "tag": "tu_van_choi_game",
+      "action": "recommend_gaming",
+      "patterns": [
+        "Điện thoại nào chơi game mượt?",
+        "Cần mua máy cấu hình mạnh chiến Genshin",
+        "Tư vấn điện thoại pin trâu chip khỏe để chiến game",
+        "Máy nào cày game tốt nhất hiện nay?",
+        "Mua máy chơi Liên Quân PUBG mượt",
+        "Điện thoại gaming giá tốt",
+        "Máy nào chip Snapdragon mạnh để chơi game",
+        "Tư vấn máy chơi game không giật lag",
+        "Cần điện thoại RAM cao chơi game nặng"
+      ],
+      "responses": [
+        "Để chiến game mượt mà không giật lag, bạn nên chọn các mẫu trang bị chip mạnh (Snapdragon 8 Gen 2/Gen 3 hoặc Apple A17 Pro) cùng RAM từ 8GB trở lên. Mình gợi ý các mẫu phù hợp bên dưới nhé!"
+      ]
+    },
+    {
+      "tag": "tu_van_chup_anh",
+      "action": "recommend_camera",
+      "patterns": [
+        "Điện thoại nào chụp ảnh đẹp?",
+        "Tư vấn máy camera tốt để chụp hình",
+        "Cần mua máy chụp ảnh selfie đẹp",
+        "Máy nào quay video chụp ảnh chuyên nghiệp",
+        "Camera điện thoại nào xịn nhất",
+        "Máy chụp hình ban đêm đẹp",
+        "Điện thoại quay TikTok Vlog nét",
+        "Tư vấn điện thoại camera chống rung OIS"
+      ],
+      "responses": [
+        "Với nhu cầu chụp ảnh và quay video sắc nét, bạn nên ưu tiên dòng máy có cảm biến lớn, chống rung quang học OIS và camera độ phân giải cao. Mình gợi ý một vài mẫu bên dưới nhé!"
+      ]
+    },
+    {
+      "tag": "tu_van_pin_trau",
+      "action": "recommend_battery",
+      "patterns": [
+        "Điện thoại pin trâu nào tốt?",
+        "Máy nào dùng pin được lâu",
+        "Cần mua máy pin khỏe dùng cả ngày",
+        "Tư vấn điện thoại pin lớn sạc nhanh",
+        "Máy nào pin 5000mAh trở lên",
+        "Điện thoại cho tài xế chạy xe công nghệ pin bền",
+        "Máy nào pin trâu nhất",
+        "Cần mua điện thoại ít phải sạc pin"
+      ],
+      "responses": [
+        "Nếu bạn cần thời lượng sử dụng bền bỉ cả ngày dài, hãy chọn các dòng máy có viên pin từ 5000mAh trở lên kèm sạc nhanh. Xem ngay các gợi ý bên dưới nhé!"
+      ]
+    },
+    {
+      "tag": "tu_van_gia_re",
+      "action": "recommend_cheap",
+      "patterns": [
+        "Điện thoại giá rẻ nào tốt?",
+        "Tư vấn máy dưới 7 triệu",
+        "Cần mua máy rẻ cho sinh viên",
+        "Máy nào giá mềm dùng ổn",
+        "Có điện thoại nào tầm 5 triệu không",
+        "Điện thoại dưới 4 triệu",
+        "Máy phụ nghe gọi giá rẻ",
+        "Tư vấn điện thoại tầm trung giá học sinh",
+        "Máy nào ngon bổ rẻ"
+      ],
+      "responses": [
+        "Shop DT có nhiều mẫu điện thoại giá mềm, pin khỏe, đáp ứng tốt nhu cầu học tập, giải trí và liên lạc hằng ngày. Mình đã lọc sẵn các mẫu bên dưới cho bạn!"
+      ]
+    },
+    {
+      "tag": "tu_van_cao_cap",
+      "action": "recommend_premium",
+      "patterns": [
+        "Điện thoại flagship nào tốt nhất?",
+        "Tư vấn máy cao cấp",
+        "Muốn mua iPhone đời mới",
+        "Máy nào xịn nhất hiện nay",
+        "Cần điện thoại cấu hình cao nhất",
+        "Tư vấn máy sang trọng cao cấp",
+        "Điện thoại đắt tiền nhất của shop",
+        "Flagship Samsung hoặc iPhone mới nhất"
+      ],
+      "responses": [
+        "Đây là các dòng flagship cao cấp nhất đang có sẵn tại Shop DT với thiết kế sang trọng, hiệu năng đỉnh cao và camera hàng đầu."
+      ]
+    },
+    {
+      "tag": "hoi_iphone",
+      "action": "recommend_premium",
+      "patterns": [
+        "Shop có bán iPhone không",
+        "Tư vấn mua iPhone",
+        "Các dòng iPhone hiện có",
+        "Giá iPhone bên mình thế nào",
+        "Có iPhone 15 Pro Max không",
+        "Muốn mua điện thoại Apple",
+        "Tư vấn iPhone chụp ảnh đẹp"
+      ],
+      "responses": [
+        "Shop DT luôn sẵn hàng các dòng iPhone chính hãng VN/A nguyên seal, bảo hành 12 tháng. Bạn tham khảo các mẫu cao cấp bên dưới hoặc gõ tên model lên thanh tìm kiếm nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_samsung",
+      "action": "recommend_premium",
+      "patterns": [
+        "Shop có bán Samsung không",
+        "Tư vấn điện thoại Samsung",
+        "Có Samsung Galaxy S24 Ultra không",
+        "Các mẫu Samsung đang bán",
+        "Tư vấn Samsung dòng A giá rẻ",
+        "Mua điện thoại Samsung màn hình đẹp"
+      ],
+      "responses": [
+        "Shop DT phân phối đầy đủ các dòng Samsung Galaxy từ phân khúc phổ thông (Galaxy A) đến cao cấp (Galaxy S24 Ultra). Bạn xem gợi ý bên dưới nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_xiaomi_realme_nokia",
+      "action": "recommend_cheap",
+      "patterns": [
+        "Có bán Xiaomi không shop",
+        "Tư vấn điện thoại Realme",
+        "Shop có điện thoại Nokia không",
+        "Có bán Nokia 6300 4G không",
+        "Có Realme C67 không",
+        "Tư vấn máy Redmi giá rẻ",
+        "Điện thoại cỏ nghe gọi Nokia"
+      ],
+      "responses": [
+        "Cửa hàng có sẵn các dòng Xiaomi, Realme và điện thoại phổ thông Nokia (như Nokia 6300 4G, Realme C67...) với mức giá cực kỳ tiết kiệm. Mình gợi ý một số mẫu bên dưới cho bạn!"
+      ]
+    },
+    {
+      "tag": "phu_kien_sac_cap",
+      "action": "info",
+      "patterns": [
+        "Cục sạc cho iPhone",
+        "Củ sạc nhanh cho điện thoại",
+        "Shop có bán củ sạc không",
+        "Mua dây sạc Type C",
+        "Cáp USB-C to USB-C",
+        "Củ sạc nhanh 65W GaN",
+        "Sạc không dây MagSafe",
+        "Cục sạc chính hãng cho Samsung",
+        "Dây sạc iPhone bao nhiêu tiền",
+        "Có bán bộ sạc nhanh không",
+        "Củ sạc",
+        "Cục sạc",
+        "Dây sạc"
+      ],
+      "responses": [
+        "Shop DT có đầy đủ phụ kiện sạc chính hãng như: Củ sạc nhanh 65W GaN, Sạc không dây MagSafe 15W, Cáp USB-C to USB-C... Bạn có thể vào mục 'Cửa hàng' hoặc gõ 'sạc' lên thanh tìm kiếm phía trên để xem giá và đặt mua ngay nhé!"
+      ]
+    },
+    {
+      "tag": "phu_kien_pin_du_phong",
+      "action": "info",
+      "patterns": [
+        "Shop có bán pin dự phòng không",
+        "Sạc dự phòng 20000mAh",
+        "Mua cục sạc dự phòng",
+        "Pin sạc dự phòng sạc nhanh",
+        "Tư vấn sạc dự phòng mang lên máy bay",
+        "Sạc dự phòng dung lượng lớn"
+      ],
+      "responses": [
+        "Shop DT đang có sẵn các mẫu Pin dự phòng dung lượng cao (10.000mAh – 20.000mAh) hỗ trợ sạc nhanh PD/QC an toàn. Bạn vào mục 'Cửa hàng' và chọn danh mục 'Phụ kiện' để xem chi tiết nhé!"
+      ]
+    },
+    {
+      "tag": "phu_kien_op_lung_cuong_luc",
+      "action": "info",
+      "patterns": [
+        "Có bán ốp lưng điện thoại không",
+        "Ốp lưng MagSafe trong suốt",
+        "Ốp lưng chống sốc",
+        "Kính cường lực điện thoại",
+        "Dán cường lực iPhone Samsung",
+        "Mua ốp lưng cho máy mới",
+        "Cường lực chống nhìn trộm"
+      ],
+      "responses": [
+        "Shop có sẵn nhiều mẫu Ốp lưng chống sốc, Ốp lưng MagSafe trong suốt và Kính cường lực bảo vệ màn hình cho đa dạng dòng máy. Bạn hãy gõ tên phụ kiện vào thanh tìm kiếm hoặc vào mục 'Cửa hàng' -> 'Phụ kiện' nhé!"
+      ]
+    },
+    {
+      "tag": "phu_kien_tai_nghe",
+      "action": "info",
+      "patterns": [
+        "Shop có bán tai nghe không",
+        "Tai nghe Bluetooth không dây",
+        "Tư vấn tai nghe chụp tai",
+        "Mua tai nghe chơi game",
+        "Tai nghe chống ồn tốt",
+        "Có bán AirPods không"
+      ],
+      "responses": [
+        "Shop DT cung cấp các dòng Tai nghe Bluetooth không dây âm thanh sống động, pin lâu và kết nối ổn định. Bạn có thể tìm 'tai nghe' trên thanh tìm kiếm để xem các mẫu đang bán nhé!"
+      ]
+    },
+    {
+      "tag": "tra_cuu_huong_dan",
+      "action": "info",
+      "patterns": [
+        "Xem hướng dẫn sử dụng ở đâu?",
+        "Chỉ tớ cách xem tài liệu hướng dẫn máy",
+        "Trang hướng dẫn sử dụng thiết bị nằm ở đâu?",
+        "Tìm sách hướng dẫn dùng điện thoại",
+        "Cách sử dụng điện thoại mới",
+        "Hướng dẫn sử dụng"
+      ],
+      "responses": [
+        "Bạn có thể truy cập vào mục 'Hướng dẫn' trên thanh menu chính của website để tra cứu chi tiết tài liệu và cách sử dụng từng dòng máy nhé."
+      ]
+    },
+    {
+      "tag": "chinh_sach_bao_hanh",
+      "action": "info",
+      "patterns": [
+        "Chính sách bảo hành như thế nào?",
+        "Máy được bảo hành bao lâu?",
+        "Điều kiện đổi trả sản phẩm lỗi",
+        "Có được đổi trả trong 30 ngày không?",
+        "Máy bị lỗi thì bảo hành ở đâu",
+        "Phụ kiện có được bảo hành không",
+        "Bảo hành chính hãng hay bảo hành cửa hàng"
+      ],
+      "responses": [
+        "Tất cả điện thoại tại Shop DT đều được bảo hành chính hãng 12 tháng, phụ kiện bảo hành 6–12 tháng và hỗ trợ 1 đổi 1 trong 30 ngày đầu nếu phát sinh lỗi từ nhà sản xuất."
+      ]
+    },
+    {
+      "tag": "hoi_van_chuyen",
+      "action": "info",
+      "patterns": [
+        "Giao hàng mất bao lâu?",
+        "Phí ship bao nhiêu?",
+        "Làm sao theo dõi đơn hàng?",
+        "Đơn của tôi đang ở đâu",
+        "Khi nào nhận được hàng",
+        "Shop có giao hàng tận nơi không",
+        "Ship tỉnh mất mấy ngày",
+        "Xem vị trí shipper ở đâu"
+      ],
+      "responses": [
+        "Đơn nội thành TP.HCM thường giao ngay trong ngày, đơn tỉnh từ 2–3 ngày. Sau khi đặt hàng, bạn vào mục 'Đơn hàng' để theo dõi trạng thái và vị trí shipper theo thời gian thực trên bản đồ!"
+      ]
+    },
+    {
+      "tag": "hoi_thanh_toan",
+      "action": "info",
+      "patterns": [
+        "Thanh toán bằng cách nào?",
+        "Có hỗ trợ trả online không?",
+        "Có thanh toán qua ví điện tử không",
+        "Phương thức thanh toán nào",
+        "Có ship COD thanh toán khi nhận hàng không",
+        "Chuyển khoản ngân hàng được không"
+      ],
+      "responses": [
+        "Shop DT hỗ trợ cả thanh toán khi nhận hàng (COD) lẫn thanh toán trực tuyến khi bạn xác nhận đơn hàng ở bước Thanh toán."
+      ]
+    },
+    {
+      "tag": "hoi_khuyen_mai",
+      "action": "info",
+      "patterns": [
+        "Shop có khuyến mãi gì không",
+        "Có mã giảm giá nào không",
+        "Sản phẩm nào đang giảm giá",
+        "Chương trình ưu đãi hôm nay",
+        "Mua máy có được tặng quà không"
+      ],
+      "responses": [
+        "Nhiều mẫu điện thoại và phụ kiện tại Shop DT đang có chương trình giảm giá trực tiếp trên trang 'Cửa hàng'. Bạn vào xem ngay các sản phẩm có nhãn giảm giá để săn ưu đãi nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_tra_gop",
+      "action": "info",
+      "patterns": [
+        "Shop có hỗ trợ trả góp không",
+        "Mua điện thoại trả góp cần giấy tờ gì",
+        "Có trả góp 0% lãi suất không",
+        "Sinh viên có mua trả góp được không"
+      ],
+      "responses": [
+        "Hiện tại website hỗ trợ đặt mua thanh toán trực tiếp hoặc COD. Để được tư vấn chi tiết chương trình trả góp qua thẻ tín dụng tại cửa hàng, bạn vui lòng gọi Hotline 1900 0000 nhé!"
+      ]
+    },
+    {
+      "tag": "huong_dan_dat_hang",
+      "action": "info",
+      "patterns": [
+        "Làm sao để đặt hàng trên web",
+        "Cách mua hàng như thế nào",
+        "Hướng dẫn đặt mua điện thoại",
+        "Tôi muốn đặt hàng thì làm sao",
+        "Đặt hàng online kiểu gì"
+      ],
+      "responses": [
+        "Rất đơn giản: Bạn chọn sản phẩm và phiên bản (màu sắc, RAM/ROM) -> bấm 'Thêm vào giỏ hàng' -> vào 'Giỏ hàng' điền địa chỉ nhận hàng và bấm 'Đặt hàng' là hoàn tất!"
+      ]
+    },
+    {
+      "tag": "hoi_tai_khoan_otp",
+      "action": "info",
+      "patterns": [
+        "Làm sao đăng ký tài khoản",
+        "Quên mật khẩu thì làm thế nào",
+        "Không nhận được mã OTP",
+        "Đổi mật khẩu tài khoản ở đâu",
+        "Cách đăng nhập vào website"
+      ],
+      "responses": [
+        "Bạn có thể bấm 'Đăng ký' ở góc trên bên phải để tạo tài khoản mới. Nếu quên mật khẩu, hãy chọn 'Quên mật khẩu' ở trang Đăng nhập và nhập email để nhận mã OTP khôi phục nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_danh_gia_phan_hoi",
+      "action": "info",
+      "patterns": [
+        "Đánh giá sản phẩm ở đâu",
+        "Làm sao gửi phản hồi về đơn hàng",
+        "Tôi muốn đánh giá shipper",
+        "Viết review sản phẩm thế nào"
+      ],
+      "responses": [
+        "Sau khi đặt hàng, bạn có thể vào chi tiết đơn hàng trong mục 'Đơn hàng' hoặc vào trang chi tiết sản phẩm để chọn số sao (1–5 sao) và gửi đánh giá về sản phẩm, dịch vụ hoặc shipper nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_tinh_trang_kho",
+      "action": "info",
+      "patterns": [
+        "Máy này còn hàng không shop",
+        "Kiểm tra tồn kho giúp mình",
+        "Sản phẩm còn sẵn trong kho không",
+        "Hết hàng thì bao giờ về thêm"
+      ],
+      "responses": [
+        "Trạng thái tồn kho thực tế được hiển thị trực tiếp trong trang chi tiết từng sản phẩm và phiên bản màu/dung lượng. Nếu còn số lượng tồn, bạn có thể đặt mua ngay!"
+      ]
+    },
+    {
+      "tag": "so_sanh_may",
+      "action": "info",
+      "patterns": [
+        "Nên mua iPhone hay Samsung",
+        "So sánh iPhone và Android",
+        "Máy nào bền hơn",
+        "Tư vấn chọn giữa hai máy",
+        "Nên chọn máy nào trong tầm giá"
+      ],
+      "responses": [
+        "Nếu bạn thích sự ổn định lâu dài, quay video mượt và giữ giá tốt thì iPhone là lựa chọn lý tưởng. Nếu thích màn hình đẹp, pin trâu, sạc siêu nhanh và nhiều tùy biến thì các dòng Samsung, Xiaomi, Realme sẽ rất phù hợp!"
+      ]
+    },
+    {
+      "tag": "chinh_hang_nguon_goc",
+      "action": "info",
+      "patterns": [
+        "Máy bên shop có phải hàng chính hãng không",
+        "Có bán hàng xách tay hay máy cũ không",
+        "Hàng nguyên seal hay đã kích hoạt",
+        "Có xuất hóa đơn VAT không"
+      ],
+      "responses": [
+        "100% điện thoại và phụ kiện tại Shop DT là hàng chính hãng mới nguyên seal, đầy đủ phụ kiện từ nhà sản xuất và hỗ trợ xuất hóa đơn đầy đủ theo yêu cầu."
+      ]
+    }
+  ]
+}

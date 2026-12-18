@@ -1,0 +1,67 @@
+{
+  "trained_at": "2026-12-14T12:30:21.103188",
+  "algorithm": "RandomForestRegressor (120 cây, depth 14)",
+  "samples": 31670,
+  "series_synthetic": 260,
+  "series_real": 10,
+  "metrics": {
+    "h7": {
+      "mae": 7.84,
+      "rmse": 14.227,
+      "r2": 0.771,
+      "baseline_mae": 8.099
+    },
+    "h30": {
+      "mae": 27.099,
+      "rmse": 43.642,
+      "r2": 0.853,
+      "baseline_mae": 28.869
+    }
+  },
+  "importances": [
+    {
+      "feature": "s28",
+      "value": 0.3637
+    },
+    {
+      "feature": "month",
+      "value": 0.1815
+    },
+    {
+      "feature": "ratio7_28",
+      "value": 0.1353
+    },
+    {
+      "feature": "max14",
+      "value": 0.1171
+    },
+    {
+      "feature": "s14",
+      "value": 0.0935
+    },
+    {
+      "feature": "log_price",
+      "value": 0.0412
+    },
+    {
+      "feature": "s7",
+      "value": 0.0386
+    },
+    {
+      "feature": "dow",
+      "value": 0.0124
+    },
+    {
+      "feature": "discount",
+      "value": 0.0104
+    },
+    {
+      "feature": "active_days28",
+      "value": 0.006
+    },
+    {
+      "feature": "days_since_sale",
+      "value": 0.0002
+    }
+  ]
+}
